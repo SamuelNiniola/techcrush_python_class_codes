@@ -1,0 +1,8 @@
+2026-05-11 11:49:33,470 - INFO - Program Started
+2026-05-11 11:49:33,470 - WARNING - This ia a warning
+2026-05-11 11:49:33,471 - ERROR - An error occured
+2026-05-11 11:50:06,887 - WARNING - This ia a warning
+2026-05-11 11:50:06,887 - ERROR - An error occured
+2026-05-11 11:50:47,924 - ERROR - An error occured
+2026-05-11 12:27:43,461 - CRITICAL - Program started
+2026-05-11 12:27:43,463 - CRITICAL - Program finished
