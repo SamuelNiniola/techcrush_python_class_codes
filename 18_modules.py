@@ -73,3 +73,8 @@ area = circle.area(radius)
 shape = circle.shape()
 print(f"The area of the {shape} with radius{radius} is {area}")
 
+
+
+
+def testing():
+    return True
