@@ -93,13 +93,13 @@ class Person:
 
 class Employee(Person):
     def __init__(self, name, age, salary):
-        # Initialize attributes from the parent (Vehicle) class
+        # Initialize attributes from the parent (Person) class
         super().__init__(name, age)
-        # Add the new attribute specific to Car
+        # Add the new attribute specific to employee
         self.salary = salary
 
     def show_details(self):
-        # Display all the details of the car
+        # Display all the details of the employee
         print(f"Employee Name: {self.name}")
         print(f"Age: {self.age}")
         print(f"Salary: {self.salary}")
